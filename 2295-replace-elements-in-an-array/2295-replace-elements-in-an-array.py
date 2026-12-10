@@ -9,9 +9,6 @@ class Solution:
             del x[i[0]]
             x[i[1]]=a
             nums[x[i[1]]]=i[1]
-    
-        
-            
         return nums
             
         
