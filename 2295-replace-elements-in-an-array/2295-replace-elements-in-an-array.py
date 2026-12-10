@@ -8,9 +8,10 @@ class Solution:
             a=x[i[0]]
             del x[i[0]]
             x[i[1]]=a
+            nums[x[i[1]]]=i[1]
     
-        for v,i in x.items():
-            nums[i]=v
+        
+            
         return nums
             
         
