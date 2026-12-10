@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0746-min-cost-climbing-stairs](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/0746-min-cost-climbing-stairs) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2295-replace-elements-in-an-array](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/2295-replace-elements-in-an-array) |
 ## Math
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/0070-climbing-stairs) |
+| [0746-min-cost-climbing-stairs](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/0746-min-cost-climbing-stairs) |
 ## Memoization
 |  |
 | ------- |
