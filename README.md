@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [2295-replace-elements-in-an-array](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/2295-replace-elements-in-an-array) |
 ## Math
 |  |
 | ------- |
@@ -23,4 +24,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [2295-replace-elements-in-an-array](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/2295-replace-elements-in-an-array) |
+## Hash Table
+|  |
+| ------- |
+| [2295-replace-elements-in-an-array](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/2295-replace-elements-in-an-array) |
 <!---LeetCode Topics End-->
