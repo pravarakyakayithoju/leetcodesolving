@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/0070-climbing-stairs) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Recursion
 |  |
@@ -29,4 +30,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/2295-replace-elements-in-an-array) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/0070-climbing-stairs) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
