@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0078-subsets](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/0078-subsets) |
 | [0746-min-cost-climbing-stairs](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/0746-min-cost-climbing-stairs) |
 | [0832-flipping-an-image](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/0832-flipping-an-image) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/1823-find-the-winner-of-the-circular-game) |
@@ -49,9 +50,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/0078-subsets) |
 | [0832-flipping-an-image](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/0832-flipping-an-image) |
 ## Matrix
 |  |
 | ------- |
 | [0832-flipping-an-image](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/0832-flipping-an-image) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
