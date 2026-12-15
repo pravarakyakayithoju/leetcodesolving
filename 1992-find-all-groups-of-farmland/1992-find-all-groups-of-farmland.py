@@ -2,7 +2,6 @@ class Solution:
     def findFarmland(self, land: list[list[int]]) -> list[list[int]]:
         res=[]
         ans=[]
-        a,b=0,0
         dr=[0,1,0,-1]
         dc=[1,0,-1,0]
         rows=len(land)
