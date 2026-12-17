@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0133-clone-graph](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/0133-clone-graph) |
 | [2295-replace-elements-in-an-array](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/2295-replace-elements-in-an-array) |
 ## Dynamic Programming
 |  |
@@ -65,11 +66,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0133-clone-graph](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/0133-clone-graph) |
 | [0684-redundant-connection](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/0684-redundant-connection) |
 | [1992-find-all-groups-of-farmland](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/1992-find-all-groups-of-farmland) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0133-clone-graph](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/0133-clone-graph) |
 | [0684-redundant-connection](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/0684-redundant-connection) |
 | [1992-find-all-groups-of-farmland](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/1992-find-all-groups-of-farmland) |
 ## Union-Find
@@ -79,5 +82,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0133-clone-graph](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/0133-clone-graph) |
 | [0684-redundant-connection](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/0684-redundant-connection) |
 <!---LeetCode Topics End-->
