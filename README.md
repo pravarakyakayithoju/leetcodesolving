@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1823-find-the-winner-of-the-circular-game](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1992-find-all-groups-of-farmland](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/1992-find-all-groups-of-farmland) |
 | [2295-replace-elements-in-an-array](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/2295-replace-elements-in-an-array) |
+| [3842-toggle-light-bulbs](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -31,11 +32,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0832-flipping-an-image](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/0832-flipping-an-image) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2295-replace-elements-in-an-array](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/2295-replace-elements-in-an-array) |
+| [3842-toggle-light-bulbs](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
 | [0133-clone-graph](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/0133-clone-graph) |
 | [2295-replace-elements-in-an-array](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/2295-replace-elements-in-an-array) |
+| [3842-toggle-light-bulbs](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/3842-toggle-light-bulbs) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -84,4 +87,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0133-clone-graph](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/0133-clone-graph) |
 | [0684-redundant-connection](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/0684-redundant-connection) |
+## Sorting
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/pravarakyakayithoju/leetcodesolving/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
